@@ -1,21 +1,45 @@
+<p align="center"><img src="docs/capa.png" alt="DECK"></p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Baixar a última versão</b></a> ·
+  <a href="#como-instalar">Como instalar</a> ·
+  <a href="#usando">Como usar</a> ·
+  <a href="#licença-gratuito-proibida-a-venda">Licença</a>
+</p>
+
 # DECK
 
-Seu Stream Deck pessoal: o celular Android vira um painel de botões e o PC executa as ações.
-Funciona só na rede local (ou pelo cabo USB); nada fica exposto na internet.
+Transforme o celular Android num Stream Deck para o seu PC.
 
+<p align="center"><img src="docs/destaque-1.png" alt="Pareia em segundos"></p>
+
+## Funções
+
+<p align="center"><img src="docs/funcoes.png" alt="Funções do DECK"></p>
+
+- **Abre tudo:** Programas, sites, pastas e arquivos. Arraste um programa para a grade e o botão sai pronto, com o ícone.
+- **Atalhos e macros:** Atalhos de teclado, textos prontos, sequências de ações e comandos.
+- **Mídia e volume:** Play, pause, próxima e o volume geral ou de cada app aberto, direto no celular.
+- **Perfis automáticos:** Um perfil por situação. Abriu o CapCut? O perfil de edição aparece sozinho.
+- **Desempenho do PC:** CPU, RAM, GPU e disco ao vivo na tela do celular.
+- **Do seu jeito:** Cores, ícones, emojis, páginas e grades de 3×2 até 8×4. Ctrl+Z desfaz.
+
+<p align="center"><img src="docs/instalar.png" alt="Como instalar"></p>
+
+<a id="como-instalar"></a>
 ## O que instalar
 
-Tudo pronto fica em `dist\`:
+Tudo fica em [**Releases**](../../releases/latest):
 
 | Arquivo | Para quê |
 |---|---|
-| `Instalar DECK 1.2.1.exe` | Instala no PC (sem pedir administrador), cria atalho e já abre. |
-| `DECK portatil 1.2.1.exe` | Mesma coisa sem instalar: roda direto do arquivo. |
+| `Instalar-DECK-1.2.1.exe` | Instala no PC (sem pedir administrador), cria atalho e já abre. |
+| `DECK-portatil-1.2.1.exe` | Mesma coisa sem instalar: roda direto do arquivo. |
 | `DECK.apk` | App do celular (Android 8 ou mais novo). |
-| `DECK - Exemplo.json` | Perfil de exemplo para importar. |
+| `DECK-Exemplo.json` | Perfil de exemplo para importar. |
 
 ### No PC
-1. Rode `Instalar DECK 1.2.1.exe`. O Windows pode mostrar "O Windows protegeu o computador" (o app não tem assinatura digital): clique em **Mais informações › Executar assim mesmo**.
+1. Rode `Instalar-DECK-1.2.1.exe`. O Windows pode mostrar "O Windows protegeu o computador" (o app não tem assinatura digital): clique em **Mais informações › Executar assim mesmo**.
 2. Na primeira vez o Windows pergunta se o DECK pode usar a rede: marque **Redes privadas** e permita.
 3. A janela mostra o QR Code e o PIN. Fechar a janela deixa o DECK no ícone da bandeja (perto do relógio).
 4. Ele já inicia junto com o Windows. Para desligar isso: botão direito no ícone da bandeja › *Iniciar com o Windows*.
@@ -49,7 +73,7 @@ Tudo pronto fica em `dist\`:
 - Clique num botão para escolher a ação: abrir programa, site ou pasta, atalho de teclado, digitar texto, mídia, volume (geral ou de um app), brilho, print, janelas, energia, script, comando, macro, trocar de perfil e widgets (relógio, data, CPU, RAM).
 - Botões de dois estados (ex.: mudo/som), confirmação antes de executar e páginas (pastas de botões).
 - Perfis: um por situação. Um perfil pode abrir sozinho quando um app fica em primeiro plano (ex.: perfil "Edição" com o CapCut na frente).
-- Menu ⋯ › *Importar perfil* / *Exportar perfil*. Para testar, importe `dist\DECK - Exemplo.json`.
+- Menu ⋯ › *Importar perfil* / *Exportar perfil*. Para testar, importe `DECK-Exemplo.json` (fica em Releases e na pasta `exemplos/`).
 - Ctrl+Z / Ctrl+Y desfazem e refazem.
 
 Os dados ficam em `%APPDATA%\DECK` (deck.json, aparelhos pareados e configurações).
