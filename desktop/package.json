@@ -1,0 +1,81 @@
+{
+  "name": "deck-desktop",
+  "productName": "DECK",
+  "version": "1.2.1",
+  "description": "Servidor do DECK: executa no PC as ações tocadas no celular.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "native": "C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /nologo /optimize+ /platform:x64 /target:winexe /r:System.Management.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:native\\deck-native.exe native\\deck-native.cs",
+    "dist": "(if exist local.cmd call .\\local.cmd) && npm run native && electron-builder --win nsis portable"
+  },
+  "author": "Dhionathan Ribeiro",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "commonjs",
+  "dependencies": {
+    "bonjour-service": "^1.3.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^38.8.6",
+    "electron-builder": "^26.18.0",
+    "lucide-static": "^0.460.0"
+  },
+  "allowScripts": {
+    "electron@38.8.6": true
+  },
+  "build": {
+    "copyright": "© 2026 Dhionathan Ribeiro",
+    "appId": "com.dhionathan.deck",
+    "productName": "DECK",
+    "executableName": "DECK",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../assets",
+        "to": "assets",
+        "filter": [
+          "*.png"
+        ]
+      },
+      {
+        "from": "native/deck-native.exe",
+        "to": "deck-native.exe"
+      },
+      {
+        "from": "../exemplos",
+        "to": "exemplos",
+        "filter": [
+          "*.json"
+        ]
+      }
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "DECK",
+      "runAfterFinish": true,
+      "artifactName": "Instalar DECK ${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "DECK portatil ${version}.${ext}"
+    }
+  }
+}

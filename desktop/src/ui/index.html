@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+<title>DECK</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand"><img id="logo" alt="" hidden><span id="brandText">DECK</span></div>
+    <nav class="tabs">
+      <button data-tab="deck" class="on">Deck</button>
+      <button data-tab="pair">Celular</button>
+    </nav>
+    <div class="status"><i id="dot"></i><span id="statusText">iniciando…</span></div>
+  </header>
+
+  <!-- ============ EDITOR ============ -->
+  <section id="tab-deck" class="view">
+    <div class="toolbar">
+      <div class="pills" id="pages"></div>
+      <button class="icon" id="addPage" title="Nova página">+</button>
+      <div class="spacer"></div>
+      <select id="profile" title="Perfil"></select>
+      <select id="gridSize" title="Tamanho da grade">
+        <option value="3x2">3 × 2</option><option value="4x3">4 × 3</option><option value="5x3">5 × 3</option>
+        <option value="6x4">6 × 4</option><option value="4x4">4 × 4</option><option value="8x4">8 × 4</option>
+      </select>
+      <button class="icon" id="more" title="Mais">⋯</button>
+    </div>
+    <div class="workspace">
+      <div class="stage" id="stage">
+        <div class="grid" id="grid"></div>
+        <p class="drophint">Arraste um programa, atalho, pasta ou arquivo para um quadrado</p>
+      </div>
+      <aside class="inspector" id="inspector"></aside>
+    </div>
+  </section>
+
+  <!-- ============ PAREAMENTO ============ -->
+  <section id="tab-pair" class="view" hidden>
+    <main class="pairmain">
+      <section class="card pair">
+        <div class="qr"><img id="qr" alt="QR de pareamento"></div>
+        <div class="pairInfo">
+          <p class="label">Parear celular</p>
+          <p class="hint">Abra o DECK no celular e leia o código, ou digite o endereço e o PIN.</p>
+          <div class="kv"><span>Endereço</span><b id="addr">—</b></div>
+          <div class="kv"><span>PIN</span><b id="pin" class="pin">——————</b></div>
+          <button id="regen">Novo PIN</button>
+          <p id="err" class="err" hidden></p>
+        </div>
+      </section>
+      <section class="card devices">
+        <p class="label">Aparelhos</p>
+        <ul id="list"></ul>
+        <p id="empty" class="hint">Nenhum aparelho pareado ainda.</p>
+      </section>
+    </main>
+    <footer><img id="aboutLogo" alt="" hidden><span id="about">DECK 0.4</span></footer>
+  </section>
+
+  <div id="menu" class="menu" hidden></div>
+  <div id="palette" class="palette" hidden>
+    <div class="paletteBox">
+      <input id="paletteInput" placeholder="Buscar ação…" autocomplete="off" spellcheck="false">
+      <ul id="paletteList"></ul>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+
+  <div id="splash" class="splash" hidden><img id="splashLogo" alt=""></div>
+
+  <script src="icons.js"></script>
+  <script src="schema.js"></script>
+  <script src="pair.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>

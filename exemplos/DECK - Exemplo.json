@@ -1,0 +1,352 @@
+{
+  "format": "deck-profile",
+  "v": 1,
+  "profile": {
+    "id": "exemplo",
+    "name": "Exemplo",
+    "apps": [],
+    "pages": [
+      {
+        "id": "e1",
+        "name": "Dia a dia",
+        "cols": 4,
+        "rows": 3,
+        "buttons": [
+          {
+            "id": "x1",
+            "pos": 0,
+            "label": "YouTube",
+            "icon": "youtube",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "open_url",
+              "url": "https://www.youtube.com"
+            }
+          },
+          {
+            "id": "x2",
+            "pos": 1,
+            "label": "Gmail",
+            "icon": "mail",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "open_url",
+              "url": "https://mail.google.com"
+            }
+          },
+          {
+            "id": "x3",
+            "pos": 2,
+            "label": "Downloads",
+            "icon": "download",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "open_path",
+              "path": "%USERPROFILE%\\Downloads"
+            }
+          },
+          {
+            "id": "x4",
+            "pos": 3,
+            "label": "Calculadora",
+            "icon": "calculator",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "open_app",
+              "path": "calc.exe"
+            }
+          },
+          {
+            "id": "x5",
+            "pos": 4,
+            "label": "Recorte",
+            "icon": "crop",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "screenshot",
+              "mode": "snip"
+            }
+          },
+          {
+            "id": "x6",
+            "pos": 5,
+            "label": "Área de trabalho",
+            "icon": "monitor",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "window",
+              "op": "show_desktop"
+            }
+          },
+          {
+            "id": "x7",
+            "pos": 6,
+            "label": "Copiar",
+            "icon": "copy",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "hotkey",
+              "keys": "ctrl+c"
+            }
+          },
+          {
+            "id": "x8",
+            "pos": 7,
+            "label": "Colar",
+            "icon": "clipboard",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "hotkey",
+              "keys": "ctrl+v"
+            }
+          },
+          {
+            "id": "x9",
+            "pos": 8,
+            "label": "Assinatura",
+            "icon": "pen-line",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "text",
+              "text": "Abraço,\nSeu nome",
+              "mode": "paste"
+            }
+          },
+          {
+            "id": "x10",
+            "pos": 9,
+            "label": "CPU",
+            "icon": "cpu",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "none"
+            },
+            "widget": "cpu"
+          },
+          {
+            "id": "x11",
+            "pos": 10,
+            "label": "RAM",
+            "icon": "memory-stick",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "none"
+            },
+            "widget": "ram"
+          },
+          {
+            "id": "x12",
+            "pos": 11,
+            "label": "Mais",
+            "icon": "folder-open",
+            "color": "#2b2b30",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "page",
+              "page": "e2"
+            }
+          }
+        ]
+      },
+      {
+        "id": "e2",
+        "name": "Mais",
+        "cols": 4,
+        "rows": 3,
+        "buttons": [
+          {
+            "id": "x13",
+            "pos": 0,
+            "label": "Voltar",
+            "icon": "arrow-left",
+            "color": "#2b2b30",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "back"
+            }
+          },
+          {
+            "id": "x14",
+            "pos": 1,
+            "label": "Som ligado",
+            "icon": "volume-2",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "volume",
+              "op": "mute",
+              "value": "on"
+            },
+            "toggle": true,
+            "on": false,
+            "alt": {
+              "label": "Mudo",
+              "icon": "volume-x",
+              "color": "#ff8a80",
+              "iconColor": "#0b0b0c",
+              "action": {
+                "type": "volume",
+                "op": "mute",
+                "value": "off"
+              }
+            }
+          },
+          {
+            "id": "x15",
+            "pos": 2,
+            "label": "Spotify −",
+            "icon": "music",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "app_volume",
+              "app": "spotify.exe",
+              "op": "step",
+              "value": -10
+            }
+          },
+          {
+            "id": "x16",
+            "pos": 3,
+            "label": "Spotify +",
+            "icon": "music",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "app_volume",
+              "app": "spotify.exe",
+              "op": "step",
+              "value": 10
+            }
+          },
+          {
+            "id": "x17",
+            "pos": 4,
+            "label": "Nota rápida",
+            "icon": "notebook-pen",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "macro",
+              "steps": [
+                {
+                  "action": {
+                    "type": "open_app",
+                    "path": "notepad.exe",
+                    "focus": false
+                  },
+                  "delay": 900
+                },
+                {
+                  "action": {
+                    "type": "text",
+                    "text": "Anotação:\n",
+                    "mode": "paste"
+                  },
+                  "delay": 0
+                }
+              ]
+            }
+          },
+          {
+            "id": "x18",
+            "pos": 5,
+            "label": "Explorador",
+            "icon": "folder",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "hotkey",
+              "keys": "win+e"
+            }
+          },
+          {
+            "id": "x19",
+            "pos": 6,
+            "label": "Gerenciador",
+            "icon": "activity",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "hotkey",
+              "keys": "ctrl+shift+esc"
+            }
+          },
+          {
+            "id": "x20",
+            "pos": 7,
+            "label": "Gravar tela",
+            "icon": "circle",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "screenshot",
+              "mode": "record"
+            }
+          },
+          {
+            "id": "x21",
+            "pos": 8,
+            "label": "Relógio",
+            "icon": "clock",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "none"
+            },
+            "widget": "clock"
+          },
+          {
+            "id": "x22",
+            "pos": 9,
+            "label": "Data",
+            "icon": "calendar",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "none"
+            },
+            "widget": "date"
+          },
+          {
+            "id": "x23",
+            "pos": 10,
+            "label": "Bloquear",
+            "icon": "lock",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "system",
+              "op": "lock"
+            }
+          },
+          {
+            "id": "x24",
+            "pos": 11,
+            "label": "Suspender",
+            "icon": "moon",
+            "color": "#1a1a1d",
+            "iconColor": "#f2f2f2",
+            "action": {
+              "type": "system",
+              "op": "sleep"
+            },
+            "confirm": true
+          }
+        ]
+      }
+    ]
+  },
+  "images": {}
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A logo é achada pelo nome em tempo de execução; não deixar o R8 removê-la. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/logo,@drawable/ic_launcher_logo" />
